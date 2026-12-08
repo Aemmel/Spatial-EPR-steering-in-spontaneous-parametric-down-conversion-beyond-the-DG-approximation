@@ -35,7 +35,7 @@ LINEWIDTH_HALF = 8.6  # \linewidth for figure
 # ================================================
 fig, ax = plt.subplots(figsize=cm2in(LINEWIDTH_FULL, 8))
 
-data = load_data("EPR_criteria_bsigma=0.1-2.5")
+data = load_data("EPR_criteria_bsigma=0.01-2.5")
 
 ax.plot(data[0], data[1], label=r'ORC for sinc')
 ax.plot(data[0], data[2], label=r'ORC for DG')
